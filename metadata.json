@@ -1,0 +1,6 @@
+{
+  "name": "PolicyLens 2.0",
+  "description": "Verified Insurance Intelligence Platform with Dual-Verification Grounded Q&A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

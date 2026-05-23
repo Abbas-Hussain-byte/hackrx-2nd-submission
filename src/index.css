@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Clean Minimalism corporate color palette */
+  --color-navy-50: #eff6ff; /* Soft sky blue-50 from Clean Minimalism spec */
+  --color-navy-100: #f8fafc; /* Fine slate-50 gray */
+  --color-navy-200: #e2e8f0; /* Soft border gray */
+  --color-navy-300: #cbd5e1;
+  --color-navy-500: #2563eb; /* True vibrant action blue */
+  --color-navy-700: #1d4ed8; /* Saturated deep blue */
+  --color-navy-800: #0f172a; /* Slate-900 background slate */
+  --color-navy-900: #020617; /* Slate-950 high contrast dark */
+
+  --color-accent-teal: #3b82f6; /* Trust elements */
+  --color-accent-emerald: #10b981; /* High compliance indicators */
+}
+
+@layer base {
+  body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-family: var(--font-sans);
+  }
+}
